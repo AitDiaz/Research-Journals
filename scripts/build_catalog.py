@@ -149,11 +149,100 @@ def render_collection(name, output_name):
     (OUTPUT / output_name).write_text("\n".join(content), encoding="utf-8")
 
 
+def render_latest_research():
+    """Generate homepage links for the three newest individual research entries."""
+    import html
+
+    entries = []
+    for collection in COLLECTIONS:
+        folder = ROOT / collection
+        if not folder.exists():
+            continue
+
+        for path in folder.rglob("*.qmd"):
+            if path.name.lower() == "index.qmd":
+                continue
+            try:
+                source = path.read_text(encoding="utf-8-sig")
+            except (OSError, UnicodeError):
+                continue
+
+            topic = yaml_scalar(source, "title") or path.stem.replace("_", " ").strip()
+            body = strip_front_matter(source)
+            meta_pattern = re.compile(
+                r'<p\\b[^>]*class=["\\'][^"\\']*\\bresearch-entry-meta\\b[^"\\']*["\\'][^>]*>(.*?)</p>',
+                flags=re.IGNORECASE | re.DOTALL,
+            )
+            matches = list(meta_pattern.finditer(body))
+
+            for position, match in enumerate(matches):
+                meta_text = re.sub(r"<[^>]+>", " ", match.group(1))
+                meta_text = re.sub(r"\\s+", " ", meta_text).strip()
+                kind_match = re.search(r"RESEARCH\\s+(NOTE|REPORT)", meta_text, flags=re.IGNORECASE)
+                date_match = re.search(r"(\\d{1,2}\\s+[A-Za-z]+\\s+\\d{4})", meta_text)
+                if not kind_match or not date_match:
+                    continue
+
+                entry_date = parse_date(date_match.group(1))
+                if not entry_date:
+                    continue
+
+                # Restrict the heading search to this entry, stopping at the next
+                # research-entry marker so a missing heading cannot borrow one.
+                section_end = matches[position + 1].start() if position + 1 < len(matches) else len(body)
+                section = body[match.end():section_end]
+                heading_match = re.search(r"(?m)^##\\s+(.+?)\\s*#*\\s*$", section)
+                if not heading_match:
+                    continue
+
+                entries.append({
+                    "date": entry_date,
+                    "kind": kind_match.group(1).upper(),
+                    "topic": topic,
+                    "title": heading_match.group(1).strip(),
+                    "path": path,
+                    "position": position,
+                })
+
+    # Sort individual entries, not files. For entries sharing a date, retain
+    # their existing order within a document and use the path as a stable tie-break.
+    entries.sort(
+        key=lambda item: (
+            item["date"],
+            item["path"].as_posix().casefold(),
+            -item["position"],
+        ),
+        reverse=True,
+    )
+
+    rows = ['<div class="latest-research-list">']
+    for item in entries[:3]:
+        relative_path = item["path"].with_suffix(".html").relative_to(ROOT).as_posix()
+        href = quote(relative_path, safe="/-._~()")
+        date_label = item["date"].strftime("%d %B %Y").upper()
+        rows.extend([
+            f'<a class="latest-research-item" href="{html.escape(href, quote=True)}">',
+            '  <span class="latest-research-meta">',
+            f'    <span class="latest-research-date">{date_label}</span>',
+            f'    <span class="latest-research-kind">RESEARCH {html.escape(item["kind"])}</span>',
+            f'    <span class="latest-research-topic">{html.escape(item["topic"])}</span>',
+            '  </span>',
+            f'  <span class="latest-research-title">{html.escape(item["title"])}</span>',
+            '</a>',
+        ])
+
+    if not entries:
+        rows.append('<p class="latest-research-empty">Research entries will appear here as they are published.</p>')
+    rows.append("</div>")
+    (OUTPUT / "latest-research.md").write_text("\\n".join(rows) + "\\n", encoding="utf-8")
+
+
 def main():
     OUTPUT.mkdir(exist_ok=True)
     for collection, output_name in COLLECTIONS.items():
         render_collection(collection, output_name)
-    print("Generated research catalogs sorted by latest note date (newest first).")
+    render_latest_research()
+    print("Generated research catalogs and the three latest individual research entries.")
 
 
 if __name__ == "__main__":
