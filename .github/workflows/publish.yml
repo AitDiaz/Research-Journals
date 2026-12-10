@@ -34,6 +34,9 @@ jobs:
       - name: Check catalog discovery
         run: python scripts/check_discovery.py
 
+      - name: Generate collection catalogs
+        run: python scripts/build_catalog.py
+
       - name: Render website
         run: quarto render
 
