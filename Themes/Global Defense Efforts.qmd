@@ -380,7 +380,7 @@ That transition—from **demand creation to execution**—is likely to define th
 ``` md
 09/09/2026
 
-#On Latest Developments on European Defense and the Paris International Space Summit
+### On Latest Developments on European Defense and the Paris International Space Summit
 
 ### Context & Geopolitical Fragmentation
 The inaugural International Space Summit kicked off today (September 9, 2026) at the Grand Palais in Paris, immediately exposing severe geopolitical fragmentation. Promoted by French President Emmanuel Macron to advance European "strategic autonomy," the event is overshadowed by a deep transatlantic split. The U.S. White House pressured domestic companies to boycott, leading to a sudden pullout by giants like SpaceX and Blue Origin. Furthermore, intra-European rifts are evident; German Chancellor Friedrich Merz and Italian PM Giorgia Meloni declined to attend, highlighting disagreements between Paris and Berlin over the funding of sovereign satellite networks versus relying on cheaper U.S. launchers.
