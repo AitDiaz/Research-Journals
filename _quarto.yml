@@ -2,8 +2,8 @@ project:
   type: website
   output-dir: _site
 website:
-  title: "Research Library"
-  description: "Independent research notes on economies, real-economy markets, firms and assets."
+  title: "Research Journals"
+  description: "Independent research on themes, economies, markets, firms and assets."
   search: true
   navbar:
     title: "RESEARCH LIBRARY"
@@ -21,7 +21,7 @@ website:
       - href: "Assets/index.qmd"
         text: Assets
   page-footer:
-    left: "Independent research notes"
+    left: "Rigurous Independent research"
     right: "Built with Quarto"
 format:
   html:
