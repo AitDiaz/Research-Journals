@@ -2,7 +2,7 @@
 title: "United States"
 ---
 
-<p class="research-entry-meta"><span class="research-entry-type">RESEARCH NOTE</span> · 12 October 2026</p>
+<p class="research-entry-meta"><span class="research-entry-type">RESEARCH NOTE</span> · 10 December 2026</p>
 
 ## On the Federal Reserve path after December meeting update
 
