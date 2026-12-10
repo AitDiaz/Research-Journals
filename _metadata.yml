@@ -1,0 +1,4 @@
+# Shared metadata for all Quarto pages.
+# The build workflow sets each source file's mtime to its last Git commit.
+date-modified: last-modified
+date-format: long
