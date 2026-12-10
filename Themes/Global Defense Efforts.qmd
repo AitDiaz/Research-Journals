@@ -1,9 +1,13 @@
-``` md
-02/09/2026
+---
+title: "Global Defense Efforts"
+description: "Research reports and analytical notes on European defence, security and strategic developments."
+---
 
-### On the current macro state of European defence industry
+<p class="research-entry-meta"><span class="research-entry-type">MACRO REPORT</span> · 02 September 2026</p>
 
-## Executive view
+## On the current macro state of European defence industry
+
+### Executive view
 
 The European defence industry is entering a fundamentally different phase of its cycle. What began after Russia's invasion of Ukraine as an urgent replenishment of depleted inventories has evolved into a broader, multi-year rearmament programme. The principal change over the past 12–24 months is that higher defence spending is increasingly becoming **institutionalised, funded and procurement-oriented**.
 
@@ -15,7 +19,7 @@ The macro picture is consequently best described as **structurally expansionary,
 
 ---
 
-## Defence spending has moved into a structurally higher regime
+### Defence spending has moved into a structurally higher regime
 
 The most important development is the scale and breadth of the increase in European defence expenditure.
 
@@ -31,7 +35,7 @@ Instead, Europe is beginning to rebuild a defence-industrial base that had been 
 
 ---
 
-## NATO has raised the structural spending anchor
+### NATO has raised the structural spending anchor
 
 The NATO spending framework represents another important regime change.
 
@@ -47,7 +51,7 @@ The result should be greater persistence in the European defence investment cycl
 
 ---
 
-## The EU is beginning to solve the financing problem
+### The EU is beginning to solve the financing problem
 
 Historically, one of Europe's principal constraints was not a lack of recognition of the security problem but a lack of fiscal mechanisms capable of financing a simultaneous increase in defence expenditure across multiple highly indebted sovereigns.
 
@@ -72,7 +76,7 @@ This should reduce, although not eliminate, the risk that fiscal constraints int
 
 ---
 
-## The composition of demand is changing
+### The composition of demand is changing
 
 The European defence industry is not simply experiencing more demand for the same products.
 
@@ -122,7 +126,7 @@ The central change is that the modern land force is becoming a more technologica
 
 ---
 
-## Europe is moving from inventory replenishment to industrial regeneration
+### Europe is moving from inventory replenishment to industrial regeneration
 
 This is arguably the most important transition for the industry.
 
@@ -155,7 +159,7 @@ The limiting factor is no longer necessarily demand. It is the industry's abilit
 
 ---
 
-## Capacity is becoming the key bottleneck
+### Capacity is becoming the key bottleneck
 
 The industry is increasingly moving through three stages:
 
@@ -192,7 +196,7 @@ The distinction between **backlog growth and backlog monetisation** will become 
 
 ---
 
-## The fiscal constraint has not disappeared
+### The fiscal constraint has not disappeared
 
 The improvement in defence spending should not be interpreted as evidence that European fiscal constraints have been solved.
 
@@ -210,7 +214,7 @@ The most important fiscal indicator is therefore increasingly the conversion of 
 
 ---
 
-## Inflation is becoming a more important industry variable
+### Inflation is becoming a more important industry variable
 
 The macro environment is also becoming less benign from an operating-cost perspective.
 
@@ -234,7 +238,7 @@ Consequently, margin progression is becoming almost as important as revenue grow
 
 ---
 
-## The industrial backdrop is improving
+### The industrial backdrop is improving
 
 The broader European manufacturing environment has also begun to recover.
 
@@ -256,7 +260,7 @@ However, it also means defence companies increasingly compete with civilian indu
 
 ---
 
-## Russia remains the central strategic driver
+### Russia remains the central strategic driver
 
 The Russia-Ukraine war remains unresolved and military activity continues at a high intensity.
 
@@ -278,7 +282,7 @@ Current policy suggests that European governments increasingly expect a long-ter
 
 ---
 
-## US burden-sharing is reinforcing European demand
+### US burden-sharing is reinforcing European demand
 
 The second structural geopolitical driver is the changing division of responsibility between Europe and the United States.
 
@@ -298,7 +302,7 @@ The answer increasingly appears to be: substantially more than in the previous t
 
 ---
 
-## European procurement policy is becoming more strategic
+### European procurement policy is becoming more strategic
 
 Another structural change is the increasing emphasis on European defence-industrial sovereignty.
 
@@ -326,7 +330,7 @@ The current direction is clearly toward greater European industrial participatio
 
 ---
 
-## Current assessment
+### Current assessment
 
 The European defence industry currently sits in an unusually favourable demand environment.
 
@@ -375,12 +379,12 @@ to:
 > **"How quickly can Europe translate the announced spending into funded procurement, and how efficiently can its defence industry convert that procurement into production, earnings and free cash flow?"**
 
 That transition—from **demand creation to execution**—is likely to define the next phase of the European defence cycle.
-```
 
-``` md
-09/09/2026
+---
 
-### On Latest Developments on European Defense and the Paris International Space Summit
+<p class="research-entry-meta"><span class="research-entry-type">RESEARCH NOTE</span> · 09 September 2026</p>
+
+## On Latest Developments on European Defense and the Paris International Space Summit
 
 ### Context & Geopolitical Fragmentation
 The inaugural International Space Summit kicked off today (September 9, 2026) at the Grand Palais in Paris, immediately exposing severe geopolitical fragmentation. Promoted by French President Emmanuel Macron to advance European "strategic autonomy," the event is overshadowed by a deep transatlantic split. The U.S. White House pressured domestic companies to boycott, leading to a sudden pullout by giants like SpaceX and Blue Origin. Furthermore, intra-European rifts are evident; German Chancellor Friedrich Merz and Italian PM Giorgia Meloni declined to attend, highlighting disagreements between Paris and Berlin over the funding of sovereign satellite networks versus relying on cheaper U.S. launchers.
@@ -394,4 +398,3 @@ Despite political friction, the summit yielded critical defense and commercial m
 * **The Exploration Company:** Secured €387 million to fund *Nyx*, a reusable independent cargo capsule for orbital space stations.
 * **ESA Launcher Challenge:** A contract finalized with Spain's PLD Space to foster homegrown commercial rockets.
 * **Satellite Life-Extension:** Eutelsat partnered with Infinite Orbits to deploy life-extending *Endurance* spacecraft in geostationary orbit.
-```
