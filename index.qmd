@@ -1,6 +1,6 @@
 ---
-title: "Research Library"
-subtitle: "A structured archive of independent research and analytical notes."
+title: "Research Journals"
+subtitle: "Independent research on themes, economies, markets, firms and assets."
 ---
 <div class="hero">
   <div class="eyebrow">RESEARCH · MACROECONOMICS · INDUSTRY · INVESTMENT</div>
