@@ -259,3 +259,53 @@ body.toc-toggle-ready.toc-open #TOC {
 @media (max-width: 700px) {
   #back-to-top-button { right: 1rem; bottom: 1rem; }
 }
+
+
+/* Centre the reading column independently of Quarto's reserved TOC margin. */
+#quarto-content.page-columns {
+  display: grid !important;
+  grid-template-columns:
+    [screen-start] minmax(1.5rem, 1fr)
+    [page-start] minmax(0, 1240px)
+    [page-end] minmax(1.5rem, 1fr)
+    [screen-end] !important;
+  max-width: none !important;
+}
+#quarto-margin-sidebar {
+  display: contents !important;
+}
+main.content {
+  grid-column: page-start / page-end !important;
+  width: 100% !important;
+  max-width: 1240px !important;
+  justify-self: center !important;
+  margin-inline: 0 !important;
+  transition: transform .22s ease;
+}
+
+/* On wide screens, make a little room to the right when Contents is open. */
+@media (min-width: 1500px) {
+  body.toc-open main.content {
+    transform: translateX(-80px);
+  }
+}
+@media (min-width: 1700px) {
+  body.toc-open main.content {
+    transform: translateX(-110px);
+  }
+}
+
+/* Keep comfortable, symmetrical page margins on smaller screens. */
+@media (max-width: 700px) {
+  #quarto-content.page-columns {
+    grid-template-columns:
+      [screen-start] 1rem
+      [page-start] minmax(0, 1fr)
+      [page-end] 1rem
+      [screen-end] !important;
+  }
+  main.content {
+    width: 100% !important;
+    max-width: none !important;
+  }
+}
