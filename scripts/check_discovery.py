@@ -14,7 +14,7 @@ def main():
         nested = assets / "Equities" / "Nested Example.qmd"
         nested.parent.mkdir(parents=True)
         nested.write_text("# Nested example\n\nA test note.\n", encoding="utf-8")
-        found = [p.relative_to(root).as_posix() for p, _ in discover(assets)]
+        found = [p.relative_to(root).as_posix() for p, _, _ in discover(assets)]
         assert found == ["Assets/Equities/Nested Example.qmd"], found
     print("PASS: recursive discovery finds nested QMD files.")
 
