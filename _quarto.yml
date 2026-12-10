@@ -31,7 +31,7 @@ format:
     toc-location: right
     toc-title: Contents
     toc-depth: 3
-    toc-expand: 1
+    toc-expand: 0
     include-after-body: toc-toggle.html
     smooth-scroll: true
     link-external-newwindow: true
