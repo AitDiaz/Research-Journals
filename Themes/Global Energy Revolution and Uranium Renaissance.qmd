@@ -1,7 +1,7 @@
 ``` md
 02/09/2026
 
-# On the Current State of World Nuclear Power Reactors & Uranium Requirements**
+### On the Current State of World Nuclear Power Reactors & Uranium Requirements
 
 The World Nuclear Association’s updated figures paint a picture of steady, resilient momentum characterized by structural modernization rather than sudden growth spikes. 
 Global baseline demand has settled firmly at 68,920 tonnes of uranium per year to feed a global fleet of 441 operable reactors. While the physical headcount of global reactors has remained relatively flat over the last two decades due to retirements balancing out new startups, net global capacity has quietly expanded by 21 GW because modern grid connections are significantly larger and more efficient than legacy units.The long-term takeaway from this data is a deep geographic bifurcation in fuel demand. 
@@ -12,7 +12,7 @@ For institutional observers, the ledger confirms a low-risk, compounding demand 
 ``` md
 09/09/20026
 
-# On Latest Developments on the Uranium Industry and the World Nuclear Symposium 2026
+### On Latest Developments on the Uranium Industry and the World Nuclear Symposium 2026
 
 The opening of the 51st World Nuclear Symposium in London has established a pivotal mandate for the nuclear sector: transitioning global capacity expansion "From Ambition to Action." Central to this mobilization is transforming nuclear projects into mainstream, investable infrastructure assets. The newly unveiled *World Nuclear Investment Guide* addresses historical valuation challenges, demonstrating that a mere 1% reduction in the cost of capital lowers the levelized cost of electricity (LCOE) by $10 to $20/MWh.
 
@@ -24,7 +24,7 @@ In response, the uranium fuel cycle and reactor supply chains are actively restr
 ``` md
 02/10/20026
 
-# On Latest Developments on Future Grid & AI Data Centres Europe 2026
+### On Latest Developments on Future Grid & AI Data Centres Europe 2026
 
 The Future Grid & AI Data Centres Europe 2026 summit, which concluded on September 29 in Frankfurt, delivered a clear mandate: Europe must rapidly unite its power grid capacity with explosive AI compute demands. Sponsored by industry titans like GE Vernova and featuring heavyweights like NVIDIA, Siemens Energy, and the European Investment Bank, the event focused on shifting from long-term infrastructure planning to immediate, actionable solutions.
 A primary breakthrough came from digital and sensor-driven technologies like Dynamic Line Rating (DLR) presented by companies such as Ampacimon. By utilizing real-time monitoring of line conditions, operators demonstrated that existing grids can immediately unlock 10% to 30% extra capacity, bypassing traditional 7-to-10-year physical build queues. Concurrently, GE Vernova introduced advanced medium-voltage power conditioners to stabilize grids against sudden AI load spikes, while showcasing behind-the-meter intelligence models that allow data centers to feed energy back to the grid during peak strain.
@@ -34,7 +34,7 @@ Beyond immediate grid relief, the long-term outlook focused heavily on localized
 ``` md
 02/10/20026
 
-# On Latest Developments on the 25th International Wind and Solar Integration Workshop
+### On Latest Developments on the 25th International Wind and Solar Integration Workshop
 
 The 25th International Wind and Solar Integration Workshop, concluded today in Porto, delivered vital technical and strategic advancements for the global transition to high-share renewable power grids.
 Central to the event’s developments was the transition from theoretical modeling to real-world deployment of grid-forming (GFM) inverter technologies. Industry giants like Siemens, Huawei, and Enercon demonstrated physical architectures capable of providing synthetic inertia and system strength, proving that grids operating under extreme penetration of variable inverter-based resources (IBR) can maintain total stability. Furthermore, pioneering sessions validated "Black Start" capabilities for wind and solar assets, proving that green generation can autonomously restore power grids following major blackout events without relying on conventional fossil-fuel thermal plants.
@@ -45,7 +45,7 @@ Finally, peer-reviewed research exposed critical operational vulnerabilities. St
 ``` md
 02/10/20026
 
-# On Latest Developments on Wolfe Research Utilities, Midstream & Clean Energy Conference 2026
+### On Latest Developments on Wolfe Research Utilities, Midstream & Clean Energy Conference 2026
 
 The Wolfe Research Utilities, Midstream & Clean Energy Conference 2026 highlighted a pivotal intersection between traditional energy infrastructure, regulatory optimization, and the surging power demands of artificial intelligence.
 The premier development emerged from NextEra Energy, which outlined a massive proposed combination with Dominion Energy to double its operational size by 2032. NextEra solidified the tech-energy alliance by confirming that Google will fully offtake power from its restarted Duane Arnold nuclear plant to fuel AI infrastructure. Management also established a strict risk-shielding framework for Small Modular Reactors (SMRs) to protect shareholder equity.

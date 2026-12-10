@@ -1,7 +1,7 @@
 ``` md
 02/09/2026
 
-# On the current macro state of European defence industry
+### On the current macro state of European defence industry
 
 ## Executive view
 
