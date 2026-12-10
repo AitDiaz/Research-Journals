@@ -26,7 +26,7 @@ website:
 format:
   html:
     theme: cosmo
-    css: styles-v2.css
+    css: styles-v3.css
     toc: true
     toc-location: right
     toc-title: Contents
