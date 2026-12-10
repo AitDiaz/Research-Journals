@@ -170,16 +170,16 @@ def render_latest_research():
             topic = yaml_scalar(source, "title") or path.stem.replace("_", " ").strip()
             body = strip_front_matter(source)
             meta_pattern = re.compile(
-                r'<p\\b[^>]*class=["\\'][^"\\']*\\bresearch-entry-meta\\b[^"\\']*["\\'][^>]*>(.*?)</p>',
+                r'<p\b[^>]*class=["\'][^"\']*\bresearch-entry-meta\b[^"\']*["\'][^>]*>(.*?)</p>',
                 flags=re.IGNORECASE | re.DOTALL,
             )
             matches = list(meta_pattern.finditer(body))
 
             for position, match in enumerate(matches):
                 meta_text = re.sub(r"<[^>]+>", " ", match.group(1))
-                meta_text = re.sub(r"\\s+", " ", meta_text).strip()
-                kind_match = re.search(r"RESEARCH\\s+(NOTE|REPORT)", meta_text, flags=re.IGNORECASE)
-                date_match = re.search(r"(\\d{1,2}\\s+[A-Za-z]+\\s+\\d{4})", meta_text)
+                meta_text = re.sub(r"\s+", " ", meta_text).strip()
+                kind_match = re.search(r"RESEARCH\s+(NOTE|REPORT)", meta_text, flags=re.IGNORECASE)
+                date_match = re.search(r"(\d{1,2}\s+[A-Za-z]+\s+\d{4})", meta_text)
                 if not kind_match or not date_match:
                     continue
 
@@ -187,11 +187,10 @@ def render_latest_research():
                 if not entry_date:
                     continue
 
-                # Restrict the heading search to this entry, stopping at the next
-                # research-entry marker so a missing heading cannot borrow one.
+                # Keep the heading search inside this entry.
                 section_end = matches[position + 1].start() if position + 1 < len(matches) else len(body)
                 section = body[match.end():section_end]
-                heading_match = re.search(r"(?m)^##\\s+(.+?)\\s*#*\\s*$", section)
+                heading_match = re.search(r"(?m)^##\s+(.+?)\s*#*\s*$", section)
                 if not heading_match:
                     continue
 
@@ -204,8 +203,8 @@ def render_latest_research():
                     "position": position,
                 })
 
-    # Sort individual entries, not files. For entries sharing a date, retain
-    # their existing order within a document and use the path as a stable tie-break.
+    # Sort individual entries, not files. Preserve document order for same-date
+    # entries in one topic, and use the path as a stable tie-break.
     entries.sort(
         key=lambda item: (
             item["date"],
@@ -234,7 +233,7 @@ def render_latest_research():
     if not entries:
         rows.append('<p class="latest-research-empty">Research entries will appear here as they are published.</p>')
     rows.append("</div>")
-    (OUTPUT / "latest-research.md").write_text("\\n".join(rows) + "\\n", encoding="utf-8")
+    (OUTPUT / "latest-research.md").write_text("\n".join(rows) + "\n", encoding="utf-8")
 
 
 def main():
