@@ -2,7 +2,7 @@
 title: "Euro Area"
 ---
 
-<p class="research-entry-meta"><span class="research-entry-type">RESEARCH NOTE</span> · 12 October 2026</p>
+<p class="research-entry-meta"><span class="research-entry-type">RESEARCH NOTE</span> · 10 December 2026</p>
 
 ## On the ECB path for interest rates
 
