@@ -3,55 +3,12 @@ title: "Global Oil Market"
 description: "Research on the structure, fundamentals, pricing, and evolving dynamics of the global crude oil and refined products markets."
 ---
 
-<p class="research-entry-meta"><span class="research-entry-type">RESEARCH NOTE</span> · 10 December 2026</p>
+<p class="research-entry-meta">
 
-## On the structure and current state of the global oil market
+[RESEARCH NOTE]{.research-entry-type} · 10 December 2026
 
-### Market structure and price formation
+</p>
 
-<!-- Map the crude oil value chain, the main market participants, benchmark pricing mechanisms (Brent, WTI, Dubai/Oman), physical differentials, futures markets, and the relationship between paper and physical markets. -->
+## On current Market Conditions for Oil and impact on the Global Economy
 
-### Global supply
-
-<!-- Assess production by region and producer, conventional versus unconventional supply, spare capacity, decline rates, investment, and the responsiveness of supply to prices. -->
-
-### OPEC+ and producer strategy
-
-<!-- Examine OPEC+ objectives, production targets versus actual output, compliance, spare capacity, cohesion, and the strategic behaviour of key producers. -->
-
-### Non-OPEC supply
-
-<!-- Focus on the United States shale sector, Brazil, Canada, Guyana, Norway and other relevant producers. Consider breakeven prices, capital discipline, hedging and project lead times. -->
-
-### Global demand
-
-<!-- Analyse demand by region and sector: transport, petrochemicals, aviation, industry and power generation. Separate cyclical drivers from structural trends, including efficiency, electrification and substitution. -->
-
-### Inventories and physical balances
-
-<!-- Track OECD and non-OECD inventories, floating storage, commercial versus strategic stocks, refinery runs, exports/imports and implied market balances. -->
-
-### Refining and refined products
-
-<!-- Assess global refining capacity, utilisation, closures and new capacity. Examine product-level balances and margins, especially gasoline, diesel, jet fuel and fuel oil. -->
-
-### Trade flows, logistics and infrastructure
-
-<!-- Map the main export routes, chokepoints, pipelines, tanker markets, freight rates and insurance costs. Consider how disruptions affect regional availability and price differentials. -->
-
-### Geopolitics and supply risks
-
-<!-- Evaluate sanctions, conflict, political instability, export controls and the potential disruption of critical producers, infrastructure and shipping routes. Distinguish headline risk from actual lost barrels. -->
-
-### Costs, investment and the long-term supply outlook
-
-<!-- Examine upstream costs, project economics, capital expenditure, reserve replacement, decline rates and the investment required to sustain or expand production. -->
-
-### Market outlook and scenarios
-
-<!-- Develop a base case and alternative scenarios for supply, demand, inventories and prices. Identify the assumptions, catalysts, transmission channels and indicators that would invalidate each scenario. -->
-
-### Key indicators to monitor
-
-<!-- Maintain a concise dashboard of the indicators most useful for updating the thesis: production, OPEC+ compliance, rig activity, inventories, refinery runs, exports, demand proxies, time spreads and benchmark prices. -->
-
+The inaugural International Space Summit kicked off today (September 9, 2026) at the Grand Palais in Paris, immediately exposing severe geopolitical fragmentation. Promoted by French President Emmanuel Macron to advance European "strategic autonomy," the event is overshadowed by a deep transatlantic split. The U.S. White House pressured domestic companies to boycott, leading to a sudden pullout by giants like SpaceX and Blue Origin. Furthermore, intra-European rifts are evident; German Chancellor Friedrich Merz and Italian PM Giorgia Meloni declined to attend, highlighting disagreements between Paris and Berlin over the funding of sovereign satellite networks versus relying on cheaper U.S. launchers.
