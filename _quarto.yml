@@ -1,8 +1,6 @@
 project:
   type: website
   output-dir: _site
-  pre-render:
-    - python scripts/build_catalog.py
 website:
   title: "Research Library"
   description: "Independent research notes on economies, real-economy markets, firms and assets."
