@@ -1,6 +1,9 @@
-``` md
-12/10/2026
-###On the Federal Reserve path after December meeting update
+---
+title: "United States"
+---
+
+<p class="research-entry-meta"><span class="research-entry-type">RESEARCH NOTE</span> · 12 October 2026</p>
+
+## On the Federal Reserve path after December meeting update
 
 Following yesterday's unanimous 25-basis-point hike to 4.00%–4.25%, the Federal Reserve has signaled a steeper tightening trajectory to counter persistent domestic price pressures. December's Summary of Economic Projections lifts the median 2027 federal funds rate forecast to 4.6%, implying two additional quarter-point increases next year—with the committee nearly split on a third. U.S. disinflation remains complicated by resilient consumer demand, AI-driven capital expenditure, tariffs, and 2.5% projected 2027 GDP growth, which keep core PCE above target until 2029. Consequently, the Fed must maintain a restrictive stance throughout 2027 to anchor inflation expectations before gradually normalizing rates toward 4.00%–4.25% in 2028.
-```
