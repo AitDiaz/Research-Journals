@@ -6,7 +6,7 @@ website:
   description: "Independent research on themes, economies, markets, firms and assets."
   search: true
   navbar:
-    title: "RESEARCH LIBRARY"
+    title: "RESEARCH JOURNALS"
     left:
       - href: index.qmd
         text: Overview
