@@ -86,7 +86,7 @@ def render_collection(name, output_name):
         href = quote(relative, safe="/-._~()")
         cards.extend([
             "::: {.research-card}",
-            f"[**{title}**]({href}.qmd){{.research-card-title}}",
+            f"[**{title}**]({href}){{.research-card-title}}",
             "",
             description,
             ":::",
