@@ -57,7 +57,7 @@ def infer_description(source):
         line = re.sub(r"\s+", " ", line).strip()
         if line:
             return line[:220] + ("…" if len(line) > 220 else "")
-    return "Open this research note."
+    return ""
 
 
 def discover(folder):
@@ -87,8 +87,7 @@ def render_collection(name, output_name):
         cards.extend([
             "::: {.research-card}",
             f"[**{title}**]({href}){{.research-card-title}}",
-            "",
-            description,
+            *(["", description] if description else []),
             ":::",
             "",
         ])
