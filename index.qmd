@@ -18,7 +18,7 @@ Five lenses for exploring the global economy and its investment landscape.
 <div class="collection-card" style="grid-column:1 / -1 !important; width:calc((100% - 1rem) / 2) !important; justify-self:center !important;"><a class="collection-card-link" href="Assets/index.html"><span class="card-index">05 / INVESTABLE ASSETS</span><h3>Assets</h3><p>Financial instruments, asset classes, valuation and portfolio perspectives.</p><span class="card-arrow">Explore collection ↗</span></a></div>
 </div>
 ## Latest Research
-The three most recent research notes and reports across the entire library.
+Explore some of our latest insights.
 
 {{< include _generated/latest-research.md >}}
 
