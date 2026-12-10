@@ -1,6 +1,10 @@
-``` md
-29/09/2026
-### On the last datapoint and trend for retail sales in Spain
+---
+title: "Spain"
+---
+
+<p class="research-entry-meta"><span class="research-entry-type">RESEARCH NOTE</span> · 29 September 2026</p>
+
+## On the last datapoint and trend for retail sales in Spain
 
 Spain’s retail trade index declined by 0.4% year-on-year (calendar-adjusted) in August 2026, maintaining the stabilization pattern observed in July. While the headline figure suggests a consumption slowdown, a granular analysis confirms a structural transition rather than a demand contraction.
 
@@ -13,4 +17,3 @@ Current data highlights a stark divergence in consumer spending allocations:
 This 2026 consolidation follows a high-growth baseline in 2025, where retail sales advanced by an exceptional 4.3%. That cyclical peak was driven by intense macroeconomic tailwinds: robust immigration inflows that elevated baseline consumption, historical record-breaking tourism volumes, and significant gains in real wages as inflation normalized to 2.7%.
 
 In conclusion, the current reading reflects a healthy normalization. Having exhausted the pent-up post-inflation demand for physical goods that fueled 2025, the Spanish consumer—backed by a resilient labor market—is systematically prioritizing experiential spending, services, and e-commerce platforms.
-```
