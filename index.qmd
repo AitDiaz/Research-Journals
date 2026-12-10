@@ -3,7 +3,7 @@ title: "Research Journals"
 subtitle: "Independent research on themes, economies, markets, firms and assets."
 ---
 <div class="hero">
-  <div class="eyebrow">GLOBAL ECONOMICS · MACROECONOMICS/MICROECONOMICS · INDUSTRY · INVESTMENT MARKETS</div>
+  <div class="eyebrow">GLOBAL ECONOMICS · MACROECONOMICS/MICROECONOMICS · FINANCIAL ANALYSIS · INVESTMENT MARKETS</div>
   <h1>Understanding the forces<br>shaping the world.</h1>
   <p class="hero-copy">An evolving collection of research notes, observations and analytical work across economies, industries, companies and assets.</p>
   <a class="hero-link" href="#collections">Explore the library <span>↘</span></a>
