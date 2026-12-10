@@ -24,7 +24,7 @@ def strip_front_matter(text):
 
 
 def yaml_scalar(text, key):
-    match = re.search(r"(?m)^" + re.escape(key) + r":\\s*(.*?)\\s*$", text)
+    match = re.search(r"(?m)^" + re.escape(key) + r":\s*(.*?)\s*$", text)
     if not match:
         return None
     value = match.group(1).strip()
@@ -36,7 +36,7 @@ def yaml_scalar(text, key):
 def parse_date(value):
     if not value:
         return None
-    value = value.strip().strip('"\\'')
+    value = value.strip().strip("\"'")
     for date_format in DATE_FORMATS:
         try:
             return datetime.strptime(value, date_format).date()
@@ -46,16 +46,15 @@ def parse_date(value):
 
 
 def latest_note_date(source):
-    # Research files can contain several dated entries. Use the newest entry
-    # date so the whole file is positioned by its most recent research update.
+    # A file may contain several dated entries. Position it by its newest entry.
     dates = []
     meta_blocks = re.findall(
-        r'<p\\b[^>]*class=["\\'][^"\\']*\\bresearch-entry-meta\\b[^"\\']*["\\'][^>]*>(.*?)</p>',
+        r'<p\b[^>]*class=["\'][^"\']*\bresearch-entry-meta\b[^"\']*["\'][^>]*>(.*?)</p>',
         source,
         flags=re.IGNORECASE | re.DOTALL,
     )
     for block in meta_blocks:
-        match = re.search(r"(\\d{1,2}\\s+[A-Za-z]+\\s+\\d{4})", block)
+        match = re.search(r"(\d{1,2}\s+[A-Za-z]+\s+\d{4})", block)
         if match:
             parsed = parse_date(match.group(1))
             if parsed:
@@ -77,7 +76,7 @@ def infer_title(path, source):
     if title:
         return title
     for line in strip_front_matter(source).splitlines():
-        heading = re.match(r"^#\\s+(.+?)\\s*#*\\s*$", line.strip())
+        heading = re.match(r"^#\s+(.+?)\s*#*\s*$", line.strip())
         if heading:
             return heading.group(1).strip()
     return path.stem.replace("_", " ").strip()
@@ -95,7 +94,7 @@ def infer_description(source):
         if line.startswith("<") or line.startswith("![") or line.startswith("["):
             continue
         line = line.replace(chr(96), "").replace("*", "").replace("_", "")
-        line = re.sub(r"\\s+", " ", line).strip()
+        line = re.sub(r"\s+", " ", line).strip()
         if line:
             return line[:220] + ("…" if len(line) > 220 else "")
     return ""
@@ -147,7 +146,7 @@ def render_collection(name, output_name):
     if not cards:
         cards = ["::: {.empty-collection}", "No research notes have been added to this collection yet.", ":::", ""]
     content = ["::: {.research-grid}", *cards, ":::", ""]
-    (OUTPUT / output_name).write_text("\\n".join(content), encoding="utf-8")
+    (OUTPUT / output_name).write_text("\n".join(content), encoding="utf-8")
 
 
 def main():
