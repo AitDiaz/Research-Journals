@@ -3,4 +3,5 @@ title: "Firms"
 description: "Company research, business models and competitive positioning."
 ---
 Company research, business models, competitive positioning and earnings.
+
 {{< include ../_generated/firms-cards.md >}}
