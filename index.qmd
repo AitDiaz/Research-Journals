@@ -3,7 +3,7 @@ title: "Research Journals"
 subtitle: "Independent research on themes, economies, markets, firms and assets."
 ---
 <div class="hero">
-  <div class="eyebrow">RESEARCH · MACROECONOMICS · INDUSTRY · INVESTMENT</div>
+  <div class="eyebrow">GLOBAL ECONOMICS · MACROECONOMICS/MICROECONOMICS · INDUSTRY · INVESTMENT MARKETS</div>
   <h1>Understanding the forces<br>shaping the world.</h1>
   <p class="hero-copy">An evolving collection of research notes, observations and analytical work across economies, industries, companies and assets.</p>
   <a class="hero-link" href="#collections">Explore the library <span>↘</span></a>
@@ -13,8 +13,8 @@ Five lenses for exploring the global economy and its investment landscape.
 <div class="collection-grid" style="display:grid !important; grid-template-columns:repeat(2,minmax(0,1fr)) !important; gap:1rem !important; width:100% !important; margin:1.6rem 0 3rem !important;">
 <div class="collection-card"><a class="collection-card-link" href="Themes/index.html"><span class="card-index">01 / THEMES</span><h3>Themes</h3><p>Structural forces, long-term transitions and cross-border developments.</p><span class="card-arrow">Explore collection ↗</span></a></div>
 <div class="collection-card"><a class="collection-card-link" href="Countries%20%26%20Economies/index.html"><span class="card-index">02 / GEOGRAPHY</span><h3>Countries &amp; Economies</h3><p>Country, regional and macroeconomic research.</p><span class="card-arrow">Explore collection ↗</span></a></div>
-<div class="collection-card"><a class="collection-card-link" href="Markets/index.html"><span class="card-index">03 / REAL ECONOMY</span><h3>Markets</h3><p>Markets for goods and services, from energy to labour and technology.</p><span class="card-arrow">Explore collection ↗</span></a></div>
-<div class="collection-card"><a class="collection-card-link" href="Firms/index.html"><span class="card-index">04 / CORPORATES</span><h3>Firms</h3><p>Company research, business models, competitive positioning and earnings.</p><span class="card-arrow">Explore collection ↗</span></a></div>
+<div class="collection-card"><a class="collection-card-link" href="Markets/index.html"><span class="card-index">03 / REAL ECONOMY</span><h3>Markets</h3><p>Markets for goods and services. Supply and demand dynamics and equilibrium conditions.</p><span class="card-arrow">Explore collection ↗</span></a></div>
+<div class="collection-card"><a class="collection-card-link" href="Firms/index.html"><span class="card-index">04 / CORPORATES</span><h3>Firms</h3><p>Company research, business models, competitive strategies and earnings.</p><span class="card-arrow">Explore collection ↗</span></a></div>
 <div class="collection-card" style="grid-column:1 / -1 !important; width:calc((100% - 1rem) / 2) !important; justify-self:center !important;"><a class="collection-card-link" href="Assets/index.html"><span class="card-index">05 / INVESTABLE ASSETS</span><h3>Assets</h3><p>Financial instruments, asset classes, valuation and portfolio perspectives.</p><span class="card-arrow">Explore collection ↗</span></a></div>
 </div>
 <div class="closing-note"><span class="eyebrow">A LIVING RESEARCH ARCHIVE</span><p>Each note stands on its own. Connections between topics help build a broader picture over time.</p></div>
