@@ -22,7 +22,7 @@ def strip_front_matter(text):
 
 
 def yaml_scalar(text, key):
-    match = re.search(r"(?m)^" + re.escape(key) + r":\\s*(.*?)\\s*$", text)
+    match = re.search(r"(?m)^" + re.escape(key) + r":\s*(.*?)\s*$", text)
     if not match:
         return None
     value = match.group(1).strip()
@@ -36,7 +36,7 @@ def infer_title(path, source):
     if title:
         return title
     for line in strip_front_matter(source).splitlines():
-        heading = re.match(r"^#\\s+(.+?)\\s*#*\\s*$", line.strip())
+        heading = re.match(r"^#\s+(.+?)\s*#*\s*$", line.strip())
         if heading:
             return heading.group(1).strip()
     return path.stem.replace("_", " ").strip()
@@ -54,7 +54,7 @@ def infer_description(source):
         if line.startswith("<") or line.startswith("![") or line.startswith("["):
             continue
         line = line.replace(chr(96), "").replace("*", "").replace("_", "")
-        line = re.sub(r"\\s+", " ", line).strip()
+        line = re.sub(r"\s+", " ", line).strip()
         if line:
             return line[:220] + ("…" if len(line) > 220 else "")
     return "Open this research note."
@@ -95,7 +95,7 @@ def render_collection(name, output_name):
     if not cards:
         cards = ["::: {.empty-collection}", "No research notes have been added to this collection yet.", ":::", ""]
     content = ["::: {.research-grid}", *cards, ":::", ""]
-    (OUTPUT / output_name).write_text("\\n".join(content), encoding="utf-8")
+    (OUTPUT / output_name).write_text("\n".join(content), encoding="utf-8")
 
 
 def main():
