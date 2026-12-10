@@ -1,0 +1,113 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+:root { --ink:#172b3a; --muted:#64727c; --paper:#f7f6f2; --line:#dedfd9; --accent:#a56d43; --white:#fffefa; }
+body { background:var(--paper); color:var(--ink); font-family:"DM Sans",sans-serif; letter-spacing:-.01em; }
+.navbar { background:rgba(247,246,242,.96); border-bottom:1px solid var(--line); box-shadow:none; }
+.navbar .navbar-brand { font-family:"DM Mono",monospace; font-size:.78rem; letter-spacing:.12em; font-weight:500; color:var(--ink); }
+.navbar .nav-link { color:#53616a; font-size:.84rem; }
+#quarto-content { max-width:1160px; } main.content { padding-top:2.4rem; }
+h1,h2,h3,h4 { color:var(--ink); letter-spacing:-.035em; }
+h1,h2.title,h2 { font-family:"Playfair Display",Georgia,serif; font-weight:600; } h2 { margin-top:2.5rem; }
+.hero { position:relative; padding:clamp(3rem,8vw,7rem) clamp(1.5rem,5vw,5rem); margin:0 0 3.5rem; background:#e9ece8; border:1px solid #dce1dc; overflow:hidden; }
+.hero:after { content:""; position:absolute; width:360px; height:360px; right:-90px; bottom:-180px; border:1px solid rgba(23,43,58,.17); border-radius:50%; box-shadow:0 0 0 36px rgba(23,43,58,.025),0 0 0 72px rgba(23,43,58,.025); }
+.eyebrow,.card-index { display:block; font-family:"DM Mono",monospace; font-size:.68rem; letter-spacing:.14em; color:var(--accent); text-transform:uppercase; }
+.hero h1 { font-size:clamp(2.8rem,6vw,5.2rem); line-height:1.02; max-width:780px; margin:1.3rem 0 1.2rem; }
+.hero-copy { max-width:560px; color:#52616a; font-size:1.08rem; line-height:1.75; }
+.hero-link { display:inline-flex; gap:1.2rem; margin-top:1.4rem; padding-bottom:.45rem; border-bottom:1px solid var(--accent); color:var(--ink); text-decoration:none; font-weight:600; }
+.collection-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; margin:1.6rem 0 3rem; }
+.collection-card { min-height:210px; display:flex; flex-direction:column; align-items:flex-start; padding:1.7rem 1.8rem; background:var(--white); border:1px solid var(--line); color:var(--ink); text-decoration:none; transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease; }
+.collection-card:hover { color:var(--ink); border-color:#b7a18d; transform:translateY(-3px); box-shadow:0 12px 28px rgba(28,42,49,.06); }
+.collection-card h3 { font-family:"Playfair Display",Georgia,serif; font-size:1.8rem; margin:1.1rem 0 .45rem; }
+.collection-card p { color:var(--muted); line-height:1.6; max-width:440px; margin-bottom:1.2rem; }
+.card-arrow { margin-top:auto; color:var(--accent); font-size:.82rem; font-weight:600; }
+.closing-note { padding:1.5rem 0 2.5rem; border-top:1px solid var(--line); max-width:720px; } .closing-note p { color:var(--muted); font-size:1.05rem; line-height:1.7; }
+.research-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; margin:2rem 0 3rem; }
+.research-card { min-height:150px; padding:1.45rem 1.55rem; background:var(--white); border:1px solid var(--line); color:var(--muted); line-height:1.65; }
+.research-card-title { display:inline-block; margin-bottom:.65rem; color:var(--ink); font-family:"Playfair Display",Georgia,serif; font-size:1.22rem; line-height:1.3; text-decoration:none; }
+.research-card-title:hover { color:var(--accent); } .empty-collection { padding:1.5rem; border:1px dashed var(--line); color:var(--muted); }
+.quarto-title-block .quarto-title .title { font-family:"Playfair Display",Georgia,serif; font-size:clamp(2.3rem,5vw,3.6rem); }
+.quarto-title-block .description { color:var(--muted); max-width:720px; } #TOC { font-size:.86rem; }
+article p { line-height:1.8; } article h1,article h2,article h3 { margin-top:2rem; }
+pre,code { font-size:.88em; } footer { border-top:1px solid var(--line); color:var(--muted); }
+@media (max-width:700px) { .collection-grid,.research-grid { grid-template-columns:1fr; } .hero { padding:2.6rem 1.4rem; } .hero h1 { font-size:2.7rem; } }
+
+
+/* Wide editorial reading layout */
+#quarto-content { max-width: 1500px; }
+main.content {
+  grid-column: page-start / page-end;
+  width: calc(100% - 3rem);
+  max-width: 1240px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Research entry metadata */
+.research-entry-meta {
+  display: flex;
+  align-items: center;
+  gap: .55rem;
+  margin: 2.2rem 0 1rem;
+  color: var(--muted);
+  font-family: "DM Mono", monospace;
+  font-size: .72rem;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+.research-entry-type {
+  color: var(--accent);
+  font-weight: 500;
+  letter-spacing: .13em;
+}
+.research-entry-meta + h2 { margin-top: .25rem; }
+main.content > hr { margin: 3.2rem 0; border-color: var(--line); opacity: 1; }
+
+/* Hide the default TOC until the reader opens the floating Contents panel */
+body.toc-toggle-ready #TOC { display: none !important; }
+body.toc-toggle-ready.toc-open #TOC {
+  display: block !important;
+  position: fixed !important;
+  top: 7rem !important;
+  right: 1.5rem !important;
+  left: auto !important;
+  width: min(320px, calc(100vw - 2rem)) !important;
+  max-height: calc(100vh - 8.5rem);
+  overflow-y: auto;
+  z-index: 1050;
+  box-sizing: border-box;
+  padding: 1.15rem 1.25rem;
+  background: var(--white);
+  border: 1px solid var(--line);
+  box-shadow: 0 14px 36px rgba(23,43,58,.14);
+}
+#toc-toggle-button {
+  position: fixed;
+  top: 5rem;
+  right: 1.5rem;
+  z-index: 1051;
+  padding: .55rem .9rem;
+  border: 1px solid var(--ink);
+  border-radius: 2px;
+  background: var(--ink);
+  color: var(--white);
+  font-family: "DM Mono", monospace;
+  font-size: .7rem;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  box-shadow: 0 4px 14px rgba(23,43,58,.12);
+}
+#toc-toggle-button:hover { background: var(--accent); border-color: var(--accent); }
+#toc-toggle-button:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+
+@media (max-width: 700px) {
+  main.content { width: calc(100% - 2rem); }
+  #toc-toggle-button { top: 4.7rem; right: 1rem; }
+  body.toc-toggle-ready.toc-open #TOC { top: 6.7rem !important; right: 1rem !important; }
+}
+
+
+/* Centre the fifth homepage collection card on the final row */
+.collection-grid > .collection-card:nth-child(5) {
+  grid-column: 1 / -1;
+  width: calc(50% - .5rem);
+  justify-self: center;
+}
