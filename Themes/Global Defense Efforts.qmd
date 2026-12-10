@@ -7,7 +7,7 @@ description: "Research reports and analytical notes on European defence, securit
 
 ## On the current macro state of European defence industry
 
-### Executive view
+#### Executive view
 
 The European defence industry is entering a fundamentally different phase of its cycle. What began after Russia's invasion of Ukraine as an urgent replenishment of depleted inventories has evolved into a broader, multi-year rearmament programme. The principal change over the past 12–24 months is that higher defence spending is increasingly becoming **institutionalised, funded and procurement-oriented**.
 
