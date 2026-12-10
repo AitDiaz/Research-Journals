@@ -1,17 +1,18 @@
-``` md
-12/10/2026
+---
+title: "Euro Area"
+---
 
-### On the ECB path for interest rates
+<p class="research-entry-meta"><span class="research-entry-type">RESEARCH NOTE</span> · 12 October 2026</p>
+
+## On the ECB path for interest rates
 
 With the deposit facility rate at 2.50%, the European Central Bank is pursuing a measured, data-dependent tightening cycle ahead of its December 17 policy meeting. Derivatives markets and consensus forecasts price in a 25-basis-point increase to 2.75%, followed by a potential final hike to 3.00% in March 2027. 
 Because Eurozone inflation—recently at 3.7%—is primarily driven by imported energy shocks while core price pressures ease and GDP growth remains subdued, policy does not require deep restriction. 
 Absent renewed oil volatility or second-round wage spillovers, the ECB is projected to hold rates steady through mid-to-late 2027 before gradually normalizing toward neutral in 2028.
-```
 
-``` md
-15/10/2026
+<p class="research-entry-meta"><span class="research-entry-type">RESEARCH NOTE</span> · 15 October 2026</p>
 
-### On latest comments about ECB stand and current financial systems risks and objectives
+## On latest comments about ECB stand and current financial systems risks and objectives
 
 Macroeconomic Outlook, Inflation, and Growth
 
@@ -20,4 +21,3 @@ ECB President Christine Lagarde provided a detailed assessment of the eurozone�
 Supervision, Radical Uncertainty, and Banking Resilience
 
 Concurrently, Executive Board member Frank Elderson and Chair of the Supervisory Board Claudia Buch focused their interventions on structural risk management within the financial sector. Speaking in Frankfurt, Elderson warned that commercial banks now face radical, non-linear uncertainties driven simultaneously by climate change, artificial intelligence, and sophisticated cyberattacks, all of which render traditional predictive models obsolete. Aligning with this view, Buch argued during a World Bank panel in Bangkok that deeper European banking integration is vital to counteract geopolitical fragmentation. Both supervisors strongly agreed that building structural resilience, securing rapid digital transitions, and proactively preparing for emerging technological threats are non-negotiable mandates to protect global banking stability.
-```
