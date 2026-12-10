@@ -1,5 +1,23 @@
 <script>
 document.addEventListener("DOMContentLoaded", function () {
+  // Back-to-top button is available on every page.
+  const topButton = document.createElement("button");
+  topButton.id = "back-to-top-button";
+  topButton.type = "button";
+  topButton.setAttribute("aria-label", "Back to top");
+  topButton.textContent = "↑ Top";
+  document.body.appendChild(topButton);
+
+  function updateTopButton() {
+    topButton.classList.toggle("is-visible", window.scrollY > 350);
+  }
+  topButton.addEventListener("click", function () {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+  window.addEventListener("scroll", updateTopButton, { passive: true });
+  updateTopButton();
+
+  // Contents toggle is only needed on pages with a table of contents.
   const toc = document.getElementById("TOC");
   if (!toc) return;
 
