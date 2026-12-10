@@ -103,3 +103,13 @@ body.toc-toggle-ready.toc-open #TOC {
   #toc-toggle-button { top: 4.7rem; right: 1rem; }
   body.toc-toggle-ready.toc-open #TOC { top: 6.7rem !important; right: 1rem !important; }
 }
+
+
+/* Centre the fifth homepage collection card on the final row */
+@media (min-width: 701px) {
+  .collection-grid > .collection-card:last-child {
+    grid-column: 1 / -1;
+    width: calc(50% - .5rem);
+    justify-self: center;
+  }
+}
