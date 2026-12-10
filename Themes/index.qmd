@@ -3,4 +3,4 @@ title: "Themes"
 description: "Structural forces and cross-border developments."
 ---
 Structural forces, long-term transitions and cross-border developments.
-{{< include _generated/themes-cards.md >}}
+{{< include ../_generated/themes-cards.md >}}
