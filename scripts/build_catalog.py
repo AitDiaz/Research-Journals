@@ -223,7 +223,6 @@ def render_latest_research():
             f'<a class="latest-research-item" href="{html.escape(href, quote=True)}">',
             '  <span class="latest-research-meta">',
             f'    <span class="latest-research-date">{date_label}</span>',
-            f'    <span class="latest-research-kind">RESEARCH {html.escape(item["kind"])}</span>',
             f'    <span class="latest-research-topic">{html.escape(item["topic"])}</span>',
             '  </span>',
             f'  <span class="latest-research-title">{html.escape(item["title"])}</span>',
