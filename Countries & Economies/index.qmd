@@ -3,4 +3,4 @@ title: "Countries & Economies"
 description: "Country, regional and macroeconomic research."
 ---
 Country, regional and macroeconomic research.
-{{< include _generated/countries-economies-cards.md >}}
+{{< include ../_generated/countries-economies-cards.md >}}
