@@ -208,3 +208,54 @@ body.toc-toggle-ready.toc-open #TOC {
   .collection-grid { grid-template-columns: minmax(0,1fr) !important; }
   .collection-grid > .collection-card { grid-column: auto !important; width: auto !important; }
 }
+
+
+/* Homepage cards: suppress link decoration on the link and every child. */
+.collection-grid .collection-card-link,
+.collection-grid .collection-card-link * {
+  text-decoration: none !important;
+  text-decoration-line: none !important;
+}
+.collection-grid .collection-card-link:hover,
+.collection-grid .collection-card-link:hover * {
+  text-decoration: none !important;
+  text-decoration-line: none !important;
+}
+
+/* Persistent back-to-top control on every page. */
+#back-to-top-button {
+  position: fixed;
+  right: 1.5rem;
+  bottom: 1.5rem;
+  z-index: 1050;
+  padding: .65rem .9rem;
+  border: 1px solid var(--ink);
+  border-radius: 2px;
+  background: var(--ink);
+  color: var(--white);
+  font-family: "DM Mono", monospace;
+  font-size: .7rem;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  box-shadow: 0 4px 14px rgba(23,43,58,.12);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(6px);
+  transition: opacity .18s ease, transform .18s ease, background .18s ease;
+}
+#back-to-top-button.is-visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+#back-to-top-button:hover {
+  background: var(--accent);
+  border-color: var(--accent);
+}
+#back-to-top-button:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+@media (max-width: 700px) {
+  #back-to-top-button { right: 1rem; bottom: 1rem; }
+}
