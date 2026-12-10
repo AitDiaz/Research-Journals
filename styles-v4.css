@@ -309,3 +309,15 @@ main.content {
     max-width: none !important;
   }
 }
+
+
+/* Date shown on each research card; cards are ordered by this latest-entry date. */
+.research-card-date {
+  margin-bottom: .55rem;
+  color: var(--accent);
+  font-family: "DM Mono", monospace;
+  font-size: .64rem;
+  letter-spacing: .1em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
