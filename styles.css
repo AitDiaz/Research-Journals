@@ -29,3 +29,77 @@ h1,h2.title,h2 { font-family:"Playfair Display",Georgia,serif; font-weight:600; 
 article p { line-height:1.8; } article h1,article h2,article h3 { margin-top:2rem; }
 pre,code { font-size:.88em; } footer { border-top:1px solid var(--line); color:var(--muted); }
 @media (max-width:700px) { .collection-grid,.research-grid { grid-template-columns:1fr; } .hero { padding:2.6rem 1.4rem; } .hero h1 { font-size:2.7rem; } }
+
+
+/* Wide editorial reading layout */
+#quarto-content { max-width: 1500px; }
+main.content {
+  grid-column: page-start / page-end;
+  width: calc(100% - 3rem);
+  max-width: 1240px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Research entry metadata */
+.research-entry-meta {
+  display: flex;
+  align-items: center;
+  gap: .55rem;
+  margin: 2.2rem 0 1rem;
+  color: var(--muted);
+  font-family: "DM Mono", monospace;
+  font-size: .72rem;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+.research-entry-type {
+  color: var(--accent);
+  font-weight: 500;
+  letter-spacing: .13em;
+}
+.research-entry-meta + h2 { margin-top: .25rem; }
+main.content > hr { margin: 3.2rem 0; border-color: var(--line); opacity: 1; }
+
+/* Hide the default TOC until the reader opens the floating Contents panel */
+body.toc-toggle-ready #TOC { display: none !important; }
+body.toc-toggle-ready.toc-open #TOC {
+  display: block !important;
+  position: fixed !important;
+  top: 7rem !important;
+  right: 1.5rem !important;
+  left: auto !important;
+  width: min(320px, calc(100vw - 2rem)) !important;
+  max-height: calc(100vh - 8.5rem);
+  overflow-y: auto;
+  z-index: 1050;
+  box-sizing: border-box;
+  padding: 1.15rem 1.25rem;
+  background: var(--white);
+  border: 1px solid var(--line);
+  box-shadow: 0 14px 36px rgba(23,43,58,.14);
+}
+#toc-toggle-button {
+  position: fixed;
+  top: 5rem;
+  right: 1.5rem;
+  z-index: 1051;
+  padding: .55rem .9rem;
+  border: 1px solid var(--ink);
+  border-radius: 2px;
+  background: var(--ink);
+  color: var(--white);
+  font-family: "DM Mono", monospace;
+  font-size: .7rem;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  box-shadow: 0 4px 14px rgba(23,43,58,.12);
+}
+#toc-toggle-button:hover { background: var(--accent); border-color: var(--accent); }
+#toc-toggle-button:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+
+@media (max-width: 700px) {
+  main.content { width: calc(100% - 2rem); }
+  #toc-toggle-button { top: 4.7rem; right: 1rem; }
+  body.toc-toggle-ready.toc-open #TOC { top: 6.7rem !important; right: 1rem !important; }
+}
