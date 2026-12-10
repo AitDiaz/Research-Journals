@@ -1,4 +1,13 @@
 ``` md
+12/10/2026
+###On the ECB path for interest rates
+
+With the deposit facility rate at 2.50%, the European Central Bank is pursuing a measured, data-dependent tightening cycle ahead of its December 17 policy meeting. Derivatives markets and consensus forecasts price in a 25-basis-point increase to 2.75%, followed by a potential final hike to 3.00% in March 2027. 
+Because Eurozone inflation—recently at 3.7%—is primarily driven by imported energy shocks while core price pressures ease and GDP growth remains subdued, policy does not require deep restriction. 
+Absent renewed oil volatility or second-round wage spillovers, the ECB is projected to hold rates steady through mid-to-late 2027 before gradually normalizing toward neutral in 2028.
+```
+
+``` md
 15/10/2026
 
 ### On latest comments about ECB stand and current financial systems risks and objectives
