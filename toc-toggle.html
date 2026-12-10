@@ -1,0 +1,33 @@
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const toc = document.getElementById("TOC");
+  if (!toc) return;
+
+  const button = document.createElement("button");
+  button.id = "toc-toggle-button";
+  button.type = "button";
+  button.setAttribute("aria-controls", "TOC");
+  button.setAttribute("aria-expanded", "false");
+  button.textContent = "Contents";
+  document.body.appendChild(button);
+  document.body.classList.add("toc-toggle-ready");
+
+  function setOpen(open) {
+    document.body.classList.toggle("toc-open", open);
+    button.setAttribute("aria-expanded", String(open));
+    button.textContent = open ? "Hide contents" : "Contents";
+  }
+
+  button.addEventListener("click", function () {
+    setOpen(!document.body.classList.contains("toc-open"));
+  });
+
+  toc.addEventListener("click", function (event) {
+    if (event.target.closest("a")) setOpen(false);
+  });
+
+  document.addEventListener("keydown", function (event) {
+    if (event.key === "Escape") setOpen(false);
+  });
+});
+</script>
