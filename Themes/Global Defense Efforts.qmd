@@ -1,6 +1,5 @@
 ---
 title: "Global Defense Efforts"
-description: "Research reports and analytical notes on European defence, security and strategic developments."
 ---
 
 <p class="research-entry-meta"><span class="research-entry-type">MACRO REPORT</span> · 02 September 2026</p>
