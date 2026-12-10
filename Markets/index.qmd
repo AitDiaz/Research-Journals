@@ -1,0 +1,6 @@
+---
+title: "Markets"
+description: "Markets for goods and services across the real economy."
+---
+Markets for goods and services across the real economy — including energy, labour, technology and other product or service markets. Financial instruments belong in Assets.
+{{< include ../_generated/markets-cards.md >}}

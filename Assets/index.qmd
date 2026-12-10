@@ -1,0 +1,6 @@
+---
+title: "Assets"
+description: "Financial instruments, asset classes and portfolio research."
+---
+Financial instruments, asset classes, valuation and portfolio perspectives. Existing nested folders are retained and scanned recursively.
+{{< include ../_generated/assets-cards.md >}}
