@@ -82,7 +82,7 @@ def render_collection(name, output_name):
     for path, source in discover(folder):
         title = infer_title(path, source)
         description = infer_description(source)
-        relative = path.relative_to(folder).with_suffix(".html").as_posix()
+        relative = path.relative_to(folder).as_posix()
         href = quote(relative, safe="/-._~()")
         cards.extend([
             "::: {.research-card}",
