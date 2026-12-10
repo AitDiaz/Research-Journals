@@ -183,6 +183,8 @@ body.toc-toggle-ready.toc-open #TOC {
   border: 1px solid var(--line);
 }
 .collection-grid > .collection-card > .collection-card-link {
+  text-decoration: none !important;
+  color: var(--ink) !important;
   display: flex !important;
   flex-direction: column !important;
   align-items: flex-start !important;
