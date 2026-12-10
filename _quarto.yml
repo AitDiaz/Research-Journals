@@ -1,0 +1,39 @@
+project:
+  type: website
+  output-dir: _site
+  pre-render:
+    - python scripts/build_catalog.py
+website:
+  title: "Research Library"
+  description: "Independent research notes on economies, real-economy markets, firms and assets."
+  search: true
+  navbar:
+    title: "RESEARCH LIBRARY"
+    left:
+      - href: index.qmd
+        text: Overview
+      - href: "Themes/index.qmd"
+        text: Themes
+      - href: "Countries & Economies/index.qmd"
+        text: Countries & Economies
+      - href: "Markets/index.qmd"
+        text: Markets
+      - href: "Firms/index.qmd"
+        text: Firms
+      - href: "Assets/index.qmd"
+        text: Assets
+  page-footer:
+    left: "Independent research notes"
+    right: "Built with Quarto"
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+    toc-depth: 3
+    smooth-scroll: true
+    link-external-newwindow: true
+    filters:
+      - filters/unfence-markdown.lua
+execute:
+  freeze: auto
