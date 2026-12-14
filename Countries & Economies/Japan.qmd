@@ -7,6 +7,7 @@ title: "Japan"
 ## On Japan’s Two-Speed Economy: CapEx and Price-Driven Exports Offset Fragile Consumption
 
 Japan’s 2026 macroeconomic data underscores a sharp divergence between resilient corporate and external indicators and deeply defensive domestic household behavior. Despite nominal wage gains exceeding 3% YoY, real household spending has contracted for 11 consecutive months (-1.4% YoY in October), weighed down by sticky inflation (+2.3% YoY) and precautionary savings. Headline retail sales (+3.6% YoY) mask this fragility, buoyed instead by inbound tourism, corporate auto purchases, and nominal price effects.
+
 Conversely, corporate capital expenditure (+5.4% YoY in Q3) and industrial orders—led by surging machine tool demand (+46.2% YoY in November)—continue to anchor growth amid AI and semiconductor investments. Meanwhile, Japan’s nominal export boom (+20.5% YoY in October) remains largely a price and currency phenomenon: export price inflation hit 15.2% YoY in November, while physical export volumes grew a modest 5.8% YoY after three years of contraction. With broad equities outperforming industrial machinery (-5.6% YoY) amid BOJ tightening expectations, Japan’s recovery remains vulnerable to external demand and energy shocks.
 
 <p class="research-entry-meta"><span class="research-entry-type">RESEARCH NOTE</span> · 03 September 2026</p>
