@@ -1,0 +1,13 @@
+---
+title: "Oil Futures"
+---
+
+<p class="research-entry-meta"><span class="research-entry-type">RESEARCH NOTE</span> · 16 December 2026</p>
+
+## On Factors Driving Current Oil Futures 
+
+Current oil futures backwardation is primarily driven by an elevated net convenience yield rather than immediate oversupply. 
+
+Following 2026 geopolitical disruptions in the Middle East and ongoing shipping risks, global on-land crude inventories remain roughly 419 million barrels below pre-conflict levels, creating a steep premium for immediate physical delivery over storage and financing costs. 
+
+Simultaneously, deferred contracts are anchored lower by expectations of a 2027 supply rebound—projected by the IEA to add 5.6 million barrels per day and create a 2.5 mb/d surplus—alongside producer hedging. Thus, near-term physical tightness and anticipated future surplus jointly shape the curve.

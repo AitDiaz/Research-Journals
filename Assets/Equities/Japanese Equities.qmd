@@ -2,7 +2,7 @@
 title: "Japan Equities"
 ---
 
-<p class="research-entry-meta"><span class="research-entry-type">RESEARCH NOTE</span> · 15 December 2026</p>
+<p class="research-entry-meta"><span class="research-entry-type">RESEARCH NOTE</span> · 16 December 2026</p>
 
 ## On Tactical Positioning For Japanese Equities
 
