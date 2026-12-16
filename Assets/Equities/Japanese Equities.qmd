@@ -1,0 +1,12 @@
+---
+title: "Japan Equities"
+---
+
+<p class="research-entry-meta"><span class="research-entry-type">RESEARCH NOTE</span> · 15 December 2026</p>
+
+## On Tactical Positioning For Japanese Equities
+
+Japanese Quality equities outperformed the broad market by +7.83% over the trailing 12 months through November 2026, supported by AI and industrial capital expenditure. 
+While long-term Japanese factor alpha historically favors Value and High Dividend Yield, strong short-term factor momentum justifies a modest, medium-conviction tactical overweight to Quality, funded via underperforming Small Caps (trading at a 19%–32% valuation discount). 
+
+Because Quality valuation spreads sit in the 75th–85th percentile (+26.5% trailing P/E; +40.0% forward P/E) rather than 90th-percentile extremes, physical equity tilts—preferably sector-neutral—offer cleaner execution than illiquid factor options, suited only for mandates with active tracking-error budgets.
